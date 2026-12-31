@@ -265,7 +265,7 @@
         </main>
 
         <footer>
-            <a href="https://platon201348.com/">&copy; 2026 Platon201348. Все права защищены.</a>
+            <a href="https://platon201348.com/">&copy; <span id="year">202</span>6 Platon201348. Все права защищены.</a>
         </footer>
 
 <!-- Yandex.Metrika counter -->
@@ -282,5 +282,8 @@
 <noscript><div><img src="https://mc.yandex.ru/watch/113882157" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
